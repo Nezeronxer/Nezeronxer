@@ -1,111 +1,73 @@
 <p align="center">
-  <img src="assets/avatar-animated.gif" width="170" alt="Nezeronxer animated avatar" />
-</p>
-
-<h1 align="center">Nezeronxer</h1>
-
-<p align="center">
-  Nezeronxer · Practical systems builder based in Russia.
+  <img src="assets/profile-header.svg" width="100%" alt="Nezeronxer, systems builder working across AI, automation, desktop tools, and networks" />
 </p>
 
 <p align="center">
-  <img src="assets/neural-banner.gif" width="860" alt="Animated neural programming banner" />
+  <img src="assets/avatar-animated.gif" width="132" alt="Nezeronxer animated avatar" />
+</p>
+
+<h3 align="center">AI-assisted systems builder from Russia</h3>
+
+<p align="center">
+  I turn rough ideas into working desktop tools, automation, networking utilities,<br />
+  and knowledge systems. Building with neural networks since 2020.
 </p>
 
 <p align="center">
   <a href="https://github.com/Nezeronxer">
-    <img alt="GitHub profile" src="https://img.shields.io/badge/github-profile-111111?style=for-the-badge&logo=github&logoColor=white">
+    <img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-Nezeronxer-0b0b10?style=flat-square&logo=github&logoColor=ffffff">
   </a>
   <a href="https://www.youtube.com/@nezeron666">
-    <img alt="YouTube channel" src="https://img.shields.io/badge/youtube-@nezeron666-111111?style=for-the-badge&logo=youtube&logoColor=ff4b4b">
+    <img alt="YouTube channel" src="https://img.shields.io/badge/YouTube-@nezeron666-0b0b10?style=flat-square&logo=youtube&logoColor=ff355d">
   </a>
-  <img alt="Discord nezeronxer" src="https://img.shields.io/badge/discord-nezeronxer-111111?style=for-the-badge&logo=discord&logoColor=a5b4fc">
-  <img alt="Python" src="https://img.shields.io/badge/python-111111?style=for-the-badge&logo=python&logoColor=7dd3fc">
-  <img alt="TypeScript" src="https://img.shields.io/badge/typescript-111111?style=for-the-badge&logo=typescript&logoColor=93c5fd">
-  <img alt="Tauri" src="https://img.shields.io/badge/tauri-111111?style=for-the-badge&logo=tauri&logoColor=c4b5fd">
+  <img alt="Discord username" src="https://img.shields.io/badge/Discord-nezeronxer-0b0b10?style=flat-square&logo=discord&logoColor=a98bff">
 </p>
 
----
+<br />
 
-## About Me
+## Signal
 
-My name is **Toliya**. I am **18 years old**, based in **Russia**, and online I go by **Nezeronxer**.
+> Practical software, clear controls, narrow blast radius, and proof that it works.
 
-I am interested in **neuroprogramming**: using neural networks as a real programming partner for thinking through systems, building tools, debugging workflows, and turning rough ideas into working software. I started working with neural networks in **2020**, and since then they have become part of how I learn, experiment, and build.
+I work where product UX meets real operations: local apps, Telegram workflows, network tooling, project memory, deployment, and security repair. I like systems that stay calm on the surface and remain understandable when something goes wrong.
 
-- I like practical projects: automation, desktop tools, bots, networking utilities, and local AI workflows.
-- Discord: **nezeronxer**.
-- YouTube: [@nezeron666](https://www.youtube.com/@nezeron666).
-- I prefer tools that are easy to operate, easy to verify, and useful outside of a demo.
+## Selected systems
 
-## My Story
+| Project | What it does |
+| :--- | :--- |
+| **[VoxFlow](https://github.com/Nezeronxer/voxflow)** | Windows-first voice workflow with hotkeys, a compact overlay, local and cloud recognition, and packaged desktop releases. |
+| **[Lichess Bot Controller](https://github.com/Nezeronxer/toliya-max.github.io)** | Public product site and distribution flow for a Windows Stockfish 18 controller, including setup, releases, and checkout. |
+| **[Lichess Bot Site](https://github.com/Nezeronxer/lichess-bot-site)** | Static companion site with automated deployment and a clear path from product overview to installed app. |
 
-I got into neural networks early, around **2020**, when AI tools still felt experimental and strange. Over time, that curiosity turned into a working style: I use models to explore ideas, write code faster, test assumptions, document projects, and build systems that would be painful to shape manually.
+## Build map
 
-For me, neuroprogramming is not about pretending AI does everything. It is about combining human direction with machine assistance: I decide what should exist, then use neural networks to accelerate the path from idea to result.
+- **AI workflows:** model-assisted development, speech recognition, local inference, and prompt-shaped tooling.
+- **Desktop:** Windows utilities, overlays, hotkeys, installers, update flows, and native-feeling controls.
+- **Automation:** Telegram bots, operator panels, content pipelines, health checks, and repeatable deployment.
+- **Networks:** VPN-oriented tooling, routing UX, subscriptions, diagnostics, and failure-safe configuration.
+- **Knowledge:** graph-backed project memory and documentation that survives long-running work.
 
-Most of my work is practical rather than decorative. I like making small systems that solve real friction: Telegram automation, desktop workflows, local tools, knowledge systems, and utilities that make technical work less chaotic.
-
-## What I Build
-
-I work on tools that sit close to real operations: Telegram automation, Windows desktop utilities, local AI workflows, project memory systems, and security-minded repair work.
-
-My favorite kind of project is calm on the surface and stubborn under load: clear controls, practical diagnostics, small blast radius, and proof that the thing actually works.
-
-## Current Focus
-
-| Area | What it means |
-| --- | --- |
-| Neuroprogramming | AI-assisted programming, prompt-shaped workflows, local experiments, and practical model-assisted development. |
-| Networking tools | VPN-oriented utilities, routing UX, subscription handling, health checks, and admin surfaces. |
-| Telegram automation | Bots, owner panels, key/proxy workflows, content pipelines, and low-friction controls. |
-| Desktop utilities | Windows-first apps, hotkeys, overlays, packaged builds, and local workflow automation. |
-| Knowledge workflows | Graph-backed project memory, documentation habits, and context that survives across sessions. |
-| Security repair | Threat modeling, practical hardening, safer defaults, and verification after fixes. |
-
-## Selected Work
-
-| Project direction | Short version |
-| --- | --- |
-| **VPN key and proxy automation** | Telegram-first workflows for delivering and managing access with cleaner owner controls. |
-| **VoxFlow-style desktop dictation** | Local speech-to-text workflow with desktop UX, hotkeys, packaged launch, and recognition diagnostics. |
-| **Lichess tooling and site work** | Product polish, checkout/security boundaries, installer trust, and distribution workflow repair. |
-| **Graphify knowledge base** | Project memory and graph-based context lookup for long-running technical work. |
-
-## Toolbox
-
-<p>
-  <img alt="Windows" src="https://img.shields.io/badge/windows-18181b?style=flat-square&logo=windows&logoColor=60a5fa">
-  <img alt="Linux" src="https://img.shields.io/badge/linux-18181b?style=flat-square&logo=linux&logoColor=facc15">
-  <img alt="PowerShell" src="https://img.shields.io/badge/powershell-18181b?style=flat-square&logo=powershell&logoColor=7dd3fc">
-  <img alt="Python" src="https://img.shields.io/badge/python-18181b?style=flat-square&logo=python&logoColor=7dd3fc">
-  <img alt="TypeScript" src="https://img.shields.io/badge/typescript-18181b?style=flat-square&logo=typescript&logoColor=93c5fd">
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-18181b?style=flat-square&logo=javascript&logoColor=fde68a">
-  <img alt="Rust" src="https://img.shields.io/badge/rust-18181b?style=flat-square&logo=rust&logoColor=fb7185">
-  <img alt="Tauri" src="https://img.shields.io/badge/tauri-18181b?style=flat-square&logo=tauri&logoColor=c4b5fd">
-  <img alt="SQLite" src="https://img.shields.io/badge/sqlite-18181b?style=flat-square&logo=sqlite&logoColor=67e8f9">
-  <img alt="GitHub" src="https://img.shields.io/badge/github-18181b?style=flat-square&logo=github&logoColor=white">
-</p>
-
-## Principles
-
-- Prefer tools that are simple to operate and easy to verify.
-- Keep risky changes narrow, staged, and reversible.
-- Make admin workflows button-driven when possible.
-- Treat documentation as part of the system, not an afterthought.
-- Ship fixes with evidence, not just good intentions.
-
-## GitHub Stats
+## Toolchain
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Nezeronxer&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&icon_color=a78bfa&bg_color=00000000">
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nezeronxer&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&bg_color=00000000">
+  <code>Windows</code>&nbsp;·&nbsp;
+  <code>Linux</code>&nbsp;·&nbsp;
+  <code>PowerShell</code>&nbsp;·&nbsp;
+  <code>Python</code>&nbsp;·&nbsp;
+  <code>TypeScript</code>&nbsp;·&nbsp;
+  <code>Rust</code>&nbsp;·&nbsp;
+  <code>Tauri</code>&nbsp;·&nbsp;
+  <code>SQLite</code>&nbsp;·&nbsp;
+  <code>GitHub Actions</code>
 </p>
 
-## Contact
+## Working rules
 
-The best place to reach me is through GitHub or Discord.
+1. Make the real artifact work, not just the local demo.
+2. Keep risky changes small, staged, and reversible.
+3. Verify the user-visible result after every meaningful fix.
+4. Treat documentation as part of the system.
 
-- GitHub: [Nezeronxer](https://github.com/Nezeronxer)
-- Discord: **nezeronxer**
-- YouTube: [@nezeron666](https://www.youtube.com/@nezeron666)
+<p align="center">
+  <sub>Open to practical tools, strange technical problems, and ideas worth turning into software.</sub>
+</p>
