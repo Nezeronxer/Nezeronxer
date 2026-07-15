@@ -1,0 +1,75 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="80" y1="20" x2="1120" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080D"/>
+      <stop offset="0.58" stop-color="#101022"/>
+      <stop offset="1" stop-color="#09070E"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="118" y1="274" x2="1048" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3158"/>
+      <stop offset="0.48" stop-color="#B56CFF"/>
+      <stop offset="1" stop-color="#5A7BFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(900 122) rotate(145) scale(420 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B46FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7B46FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#FFFFFF" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="frameClip">
+      <rect x="16" y="16" width="1168" height="328" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect x="16" y="16" width="1168" height="328" rx="26" fill="url(#background)"/>
+    <rect x="16" y="16" width="1168" height="328" fill="url(#grid)"/>
+    <rect x="16" y="16" width="1168" height="328" fill="url(#glow)"/>
+
+    <path d="M-22 286C134 230 199 326 346 262C487 201 547 304 701 232C847 164 914 207 1234 65" stroke="url(#signal)" stroke-opacity="0.19" stroke-width="38" filter="url(#softGlow)"/>
+    <path d="M-22 286C134 230 199 326 346 262C487 201 547 304 701 232C847 164 914 207 1234 65" stroke="url(#signal)" stroke-width="2"/>
+
+    <g stroke="#C881FF" stroke-opacity="0.42">
+      <path d="M762 54L842 93L922 58L1010 112L1090 70"/>
+      <path d="M842 93L874 164L1010 112L1058 190"/>
+      <path d="M922 58L958 151L1058 190L1146 132"/>
+      <path d="M874 164L956 229L1058 190L1116 256"/>
+    </g>
+    <g fill="#FF4670">
+      <circle cx="762" cy="54" r="4"/>
+      <circle cx="842" cy="93" r="5"/>
+      <circle cx="922" cy="58" r="3"/>
+      <circle cx="1010" cy="112" r="6"/>
+      <circle cx="1090" cy="70" r="3"/>
+      <circle cx="874" cy="164" r="3"/>
+      <circle cx="958" cy="151" r="4"/>
+      <circle cx="1058" cy="190" r="5"/>
+      <circle cx="1146" cy="132" r="3"/>
+      <circle cx="956" cy="229" r="4"/>
+      <circle cx="1116" cy="256" r="3"/>
+    </g>
+
+    <text x="74" y="79" fill="#FF5377" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">PROFILE / 2026</text>
+    <text x="70" y="183" fill="#F8F7FF" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="-2">NEZERONXER</text>
+    <text x="74" y="222" fill="#C9C5D8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" letter-spacing="2">SYSTEMS · AUTOMATION · DESKTOP · NETWORKS</text>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">
+      <text x="74" y="303" fill="#918CA4">BUILD MODE</text>
+      <text x="178" y="303" fill="#FFFFFF">PRACTICAL</text>
+      <text x="325" y="303" fill="#918CA4">AI SINCE</text>
+      <text x="406" y="303" fill="#FFFFFF">2020</text>
+      <text x="499" y="303" fill="#918CA4">BASE</text>
+      <text x="551" y="303" fill="#FFFFFF">RU</text>
+    </g>
+
+    <path d="M1046 286H1128" stroke="#FFFFFF" stroke-opacity="0.24"/>
+    <path d="M1128 286H1160" stroke="#FF3158" stroke-width="3"/>
+    <text x="1046" y="310" fill="#807A91" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.4">SIGNAL: ONLINE</text>
+  </g>
+
+  <rect x="16.5" y="16.5" width="1167" height="327" rx="25.5" stroke="#FFFFFF" stroke-opacity="0.12"/>
+</svg>
